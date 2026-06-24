@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://github.com/zen-ham/pygeoaxis/blob/master/asset1.png?raw=true" alt="ss" width="100%" />
+  <img src="https://gitlab.com/zenham/pygeoaxis/-/blob/master/asset1.png?raw=true" alt="ss" width="100%" />
 </div>
 
 ---
